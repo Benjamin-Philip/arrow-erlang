@@ -35,6 +35,7 @@ permissions:
 
 jobs:
   preview-url:
+    if: github.actor != 'dependabot[bot]'
     name: Preview URL
     runs-on: ubuntu-latest
     steps:
