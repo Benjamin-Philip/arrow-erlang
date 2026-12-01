@@ -96,7 +96,7 @@ jobs:
            artifact_name: docs-${{ github.sha }}
 
   generate_preview_message:
-    name: Generate Preview Message on fork
+    name: Generate Preview Message
     if: github.event_name != 'push'
     needs: build
 
