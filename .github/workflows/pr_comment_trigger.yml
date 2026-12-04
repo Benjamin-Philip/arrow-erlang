@@ -22,6 +22,8 @@ on:
     types:
       - opened
 
+permissions: {}
+
 jobs:
   trigger_comment:
     runs-on: ubuntu-latest
